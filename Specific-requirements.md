@@ -52,6 +52,11 @@ Example of Users:
 
 <img width="313" alt="Screenshot 2023-08-21 at 2 34 09 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/ffcf9b20-cbf9-48b2-9854-d93c5a11c58e">
 
+Examples of Nurserys:
+
+<img width="376" alt="Screenshot 2023-08-21 at 5 12 32 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/36190d4e-247c-48c3-bb00-3822f1ca408f">
+
+
 # 3.6. Design constraints
 - Since the application is intended to be a kind of social network combined with transport platforms that handle massive information, it was decided to use a non-relational database.
 - Since the FireBase service provides the start and registration of users through Google and makes everything easier with integration and documentation, it has been decided to make the same use; FireStore has been selected as the database, since the FireBase service offers integration with it.
