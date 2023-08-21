@@ -47,7 +47,8 @@
 
 - We need to consider that Firebase is a NoSQL data base, so we need to use the "Collections" that FireStore offer to us, so we need to create and integrate 1 for Users, 1 for Caregivers and finally 1 for the nursery's.
 - The info will be save in JSON format.
-Users:
+
+Example of Users:
 <img width="313" alt="Screenshot 2023-08-21 at 2 34 09 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/ffcf9b20-cbf9-48b2-9854-d93c5a11c58e">
 
 # 3.6. Design constraints
