@@ -1,4 +1,4 @@
-# 1.3. Data Model
+# 1.3. Data Model:
 
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/8e9e2b58-246b-4523-89ce-2d1320959796)
 
@@ -36,7 +36,10 @@ This is the login and register section, you can access with google or fill the i
 
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/cb27f68c-ffec-472e-a650-306bc1258116)
 
-# 3. Repository 
+# 3. Repository:
 
 Link of our repository and development: https://github.com/ccordobab/ProyectoIntegrador1/tree/master
 
+# 4. Video:
+
+# 5. Project management:
