@@ -11,7 +11,7 @@
 
 <img width="376" alt="Screenshot 2023-08-21 at 5 12 32 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/36190d4e-247c-48c3-bb00-3822f1ca408f">
 
-# Mockups:
+# 2. Mockups:
 
 ## Main Page for Clients:
 In this view of the web the clients or persons who are interested in our services can check different images and phrases of our compromise with the labor of loving and care about pets, this with the idea to make the users or clients fall in love.
@@ -36,7 +36,7 @@ This is the login and register section, you can access with google or fill the i
 
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/cb27f68c-ffec-472e-a650-306bc1258116)
 
+# 3. Repository 
 
-
-
+Link of our repository and development: https://github.com/ccordobab/ProyectoIntegrador1/tree/master
 
