@@ -1,5 +1,5 @@
 # 1.1 Deployment Diagram
-![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/88986307-9f78-4e36-9f7e-28f84a8bd72c)
+![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/111298124/ee43cfcc-4970-4205-ab12-0c3159981b49)
 
 
 # 1.2 Component Diagram
