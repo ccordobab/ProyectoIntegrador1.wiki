@@ -1,4 +1,24 @@
-# 1.3. Data Model:
+# 1.1 Deployment Diagram
+![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/88986307-9f78-4e36-9f7e-28f84a8bd72c)
+
+
+# 1.2 Component Diagram
+![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/f81ec0a2-f737-41d9-851a-cf1263dd1f99)
+
+- User: The actor of the software, the ones that have a relation with the system and the one that can demand the functionalities
+
+- Account: Every user must have an account in which all of the personal information must be given, used to identify users.
+
+- Map: Provides the location of the user and shows it on a map where it is located, it works with the information from the accounts.
+
+- Service: The main event and main functionality from the software, it is the main action of the system.
+
+- Security: All of the security features that the software needs to be safe are here, all of the data form the users and from all the services are connected to this
+
+- Mega encrypter: Its main function is to encrypt all the data that needs to be secured, it takes a big matter in all of the programs security
+
+
+# 1.3. Data Model
 
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/8e9e2b58-246b-4523-89ce-2d1320959796)
 
@@ -36,10 +56,7 @@ This is the login and register section, you can access with google or fill the i
 
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/cb27f68c-ffec-472e-a650-306bc1258116)
 
-# 3. Repository:
+# 3. Repository 
 
 Link of our repository and development: https://github.com/ccordobab/ProyectoIntegrador1/tree/master
 
-# 4. Video:
-
-# 5. Project management:
