@@ -65,5 +65,12 @@ Link of our repository and development: https://github.com/ccordobab/ProyectoInt
 Link of the video: https://eafit-my.sharepoint.com/:v:/g/personal/npenaj_eafit_edu_co/ES5oyGJ2Hu9PjMfXQmOx1IoBAV1GxIJM0pOd6HQYyY7QLQ
 
 # 5. Project management:
+meetings:
 
+<img width="988" alt="Screenshot 2023-09-13 at 9 42 31 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/cda9f854-cf27-4fb6-a5fb-07cd8b6f416d">
 
+- Camilo: I decide to investigate the different forms to integrate the services, a cause of this i made the deployment diagram, to show the research. Also help with the code in the promotional part.
+- Nicolas: I search the flow of the app, how the user can connect with the application and interact in the best way posible, a cause of this i create the component diagram,  Also help with the code in the service part.
+- Juan Esteban: I coordinate the roles and help with the code in the login and main page part, also with my teammates develop the data model that demonstrate the flow of the different parts that can use in our data. 
+
+We consider that to improve in our practices, we can regulate our time to develop a better page, this can help us to coordinate better the different ideas and the best practices.
