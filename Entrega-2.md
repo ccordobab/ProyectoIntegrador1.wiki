@@ -62,7 +62,7 @@ Link of our repository and development: https://github.com/ccordobab/ProyectoInt
 
 # 4. Video:
 
-Link of the video: 
+Link of the video: https://eafit-my.sharepoint.com/:v:/g/personal/npenaj_eafit_edu_co/ES5oyGJ2Hu9PjMfXQmOx1IoBAV1GxIJM0pOd6HQYyY7QLQ
 
 # 5. Project management:
 
