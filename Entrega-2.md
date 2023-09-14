@@ -1,7 +1,6 @@
 # 1.1 Deployment Diagram
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/111298124/ee43cfcc-4970-4205-ab12-0c3159981b49)
 
-
 # 1.2 Component Diagram
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/f81ec0a2-f737-41d9-851a-cf1263dd1f99)
 
@@ -68,7 +67,7 @@ Link of the video: https://eafit-my.sharepoint.com/:v:/g/personal/npenaj_eafit_e
 
 ### meetings:
 
-<img width="988" alt="Screenshot 2023-09-13 at 9 42 31 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/cda9f854-cf27-4fb6-a5fb-07cd8b6f416d">
+<img width="669" alt="Screenshot 2023-09-13 at 9 56 27 PM" src="https://github.com/ccordobab/ProyectoIntegrador1/assets/105470955/b4f4b263-ecd6-4e34-b08a-ee678dc22d37">
 
 - Camilo: I decide to investigate the different forms to integrate the services, a cause of this i made the deployment diagram, to show the research. Also help with the code in the promotional part.
 - Nicolas: I search the flow of the app, how the user can connect with the application and interact in the best way posible, a cause of this i create the component diagram,  Also help with the code in the service part.
