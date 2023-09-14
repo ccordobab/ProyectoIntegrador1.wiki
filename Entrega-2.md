@@ -2,19 +2,14 @@
 ![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/111298124/ee43cfcc-4970-4205-ab12-0c3159981b49)
 
 # 1.2 Component Diagram
-![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/f81ec0a2-f737-41d9-851a-cf1263dd1f99)
+![image](https://github.com/ccordobab/ProyectoIntegrador1/assets/114156568/d0bb5e17-1785-4206-8a15-d8505e6b8dfa)
 
-- User: The actor of the software, the ones that have a relation with the system and the one that can demand the functionalities
 
-- Account: Every user must have an account in which all of the personal information must be given, used to identify users.
-
-- Map: Provides the location of the user and shows it on a map where it is located, it works with the information from the accounts.
+- User: The actor of the software, the ones that have a relation with the system and the one that can demand the functionalities.
 
 - Service: The main event and main functionality from the software, it is the main action of the system.
 
-- Security: All of the security features that the software needs to be safe are here, all of the data form the users and from all the services are connected to this
-
-- Mega encrypter: Its main function is to encrypt all the data that needs to be secured, it takes a big matter in all of the programs security
+- Security: All of the security features that the software needs to be safe are here, all of the data form the users and from all the services are connected to this, encrypts all of the data in order to be safe.
 
 
 # 1.3. Data Model
