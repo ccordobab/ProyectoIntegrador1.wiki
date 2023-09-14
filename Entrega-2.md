@@ -11,6 +11,8 @@
 
 - Security: All of the security features that the software needs to be safe are here, all of the data form the users and from all the services are connected to this, encrypts all of the data in order to be safe.
 
+- Chat: Provides a direct contact between the pet owner and the caretaker.
+
 
 # 1.3. Data Model
 
